@@ -1,0 +1,9 @@
+{
+    "arch": "x86_64",
+    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "machine": "runnervmr193z",
+    "num_cpu": "4",
+    "os": "Linux 7.0.0-1024-azure",
+    "ram": "16759398400",
+    "version": 1
+}
