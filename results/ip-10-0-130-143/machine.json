@@ -1,9 +1,0 @@
-{
-    "arch": "x86_64",
-    "cpu": "Intel(R) Xeon(R) 6975P-C",
-    "machine": "ip-10-0-130-143",
-    "num_cpu": "4",
-    "os": "Linux 7.0.0-1021-aws",
-    "ram": "16463368192",
-    "version": 1
-}

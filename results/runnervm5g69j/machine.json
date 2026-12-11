@@ -1,9 +1,9 @@
 {
     "arch": "x86_64",
-    "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+    "cpu": "Intel(R) Xeon(R) 6973P-C",
     "machine": "runnervm5g69j",
     "num_cpu": "4",
     "os": "Linux 7.0.0-1020-azure",
-    "ram": "16758390784",
+    "ram": "16758386688",
     "version": 1
 }
